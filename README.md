@@ -1,7 +1,7 @@
 # SNAP
 
 **SNAP (Swift Network Automation Program) turns a spare computer into a ready-to-use virtual lab from a single USB stick.**
-
+[![Architecture diagram of palpabean/snap](https://gitdiagram.com/palpabean/snap/diagram.png)](https://gitdiagram.com/palpabean/snap?utm_source=readme&utm_medium=picture)
 Boot the spare computer from the stick, confirm a few settings, and about an hour later it is running:
 
 - **Proxmox VE**, the hypervisor, managed from your browser.
